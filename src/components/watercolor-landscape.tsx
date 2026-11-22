@@ -441,6 +441,14 @@ export function WatercolorLandscape() {
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
+    const timer = window.setTimeout(
+      () => setIndex((current) => (current + 1) % PAINTING_COUNT),
+      10_000,
+    );
+    return () => window.clearTimeout(timer);
+  }, [index]);
+
+  useEffect(() => {
     const canvas = canvasRef.current;
     const ctx = canvas?.getContext("2d", { alpha: false });
     if (!canvas || !ctx) return;
@@ -478,7 +486,7 @@ export function WatercolorLandscape() {
       >
         <canvas ref={canvasRef} width={W} height={H} className="block aspect-[900/320] w-full" aria-hidden="true" />
         <span className="absolute bottom-3 right-3 rounded-sm bg-background/85 px-2.5 py-1 font-mono text-[10px] text-foreground shadow-sm backdrop-blur-sm sm:bottom-4 sm:right-4">
-          {String(index + 1).padStart(2, "0")} / {String(PAINTING_COUNT).padStart(2, "0")} · {t(`paintings.${index}`)} ↗
+          {String(index + 1).padStart(2, "0")} / {String(PAINTING_COUNT).padStart(2, "0")}
         </span>
       </button>
     </div>

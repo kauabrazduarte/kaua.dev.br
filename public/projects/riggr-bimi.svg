@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 512 512">
+  <title>Riggr</title>
+  <rect width="512" height="512" rx="112" fill="#0a0a0c"/>
+  <rect x="139.0000" y="106.0000" width="85.7136" height="85.7136" rx="21.4284" fill="#fafafa"/>
+  <rect x="139.0000" y="213.1420" width="85.7136" height="85.7136" rx="21.4284" fill="#eeeeee"/>
+  <rect x="246.1420" y="213.1420" width="85.7136" height="85.7136" rx="21.4284" fill="#8e8e8f"/>
+  <rect x="288.9988" y="320.2840" width="85.7136" height="85.7136" rx="21.4284" fill="#6a6a6b"/>
+  <rect x="139.0000" y="320.2840" width="85.7136" height="85.7136" rx="21.4284" fill="#d6d6d6"/>
+  <rect x="246.1420" y="106.0000" width="85.7136" height="85.7136" rx="21.4284" fill="#bebebe"/>
+</svg>

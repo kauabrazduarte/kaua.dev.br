@@ -64,12 +64,9 @@
     }
   },
   "projects": {
-    "kicker": "Proyectos",
-    "title": "Trabajos seleccionados",
-    "subtitle": "Una muestra de lo que vengo construyendo. Más en GitHub.",
-    "viewCode": "Código",
-    "viewLive": "Demo",
-    "viewAll": "Ver todo en GitHub"
+    "kicker": "Lo que ofrezco",
+    "title": "Mis soluciones",
+    "subtitle": "Empresas y productos que creé para ayudar a personas y negocios."
   },
   "experience": {
     "kicker": "Trayectoria",

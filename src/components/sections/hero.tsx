@@ -20,12 +20,12 @@ export function HeroSection() {
 
       <div className="mx-auto w-full max-w-2xl px-6 pb-12 sm:pb-16">
         <div className="relative flex items-start gap-3 sm:gap-4">
-          <div className="-mt-8 ml-3 shrink-0 rounded-2xl border border-border bg-white p-1 shadow-sm sm:-mt-10 sm:ml-4">
+          <div className="-mt-10 ml-3 shrink-0 rounded-full border-2 border-white dark:border-black sm:-mt-12 sm:ml-4">
             <AvatarLightbox
               src={siteConfig.github.avatar}
               alt={siteConfig.name}
-              size={88}
-              thumbClassName="size-[72px] sm:size-[88px]"
+              size={104}
+              thumbClassName="size-[88px] sm:size-[104px]"
               priority
             />
           </div>

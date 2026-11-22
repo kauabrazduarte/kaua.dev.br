@@ -64,12 +64,9 @@
     }
   },
   "projects": {
-    "kicker": "项目",
-    "title": "精选作品",
-    "subtitle": "我一直在构建的项目示例。更多内容在 GitHub。",
-    "viewCode": "代码",
-    "viewLive": "演示",
-    "viewAll": "在 GitHub 上查看全部"
+    "kicker": "我提供的服务",
+    "title": "我的解决方案",
+    "subtitle": "我为帮助个人和企业而创建的公司与产品。"
   },
   "experience": {
     "kicker": "经历",

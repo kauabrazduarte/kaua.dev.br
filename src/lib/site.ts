@@ -65,7 +65,7 @@ export const siteConfig = {
   github: {
     username: "kauabrazduarte",
     // Avatar is bundled in /public so the profile and previews use the same image.
-    avatar: "/avatar-ink.png",
+    avatar: "/avatar.png",
   },
   workplaces: [
     { name: "Marcos Jocober", aka: "TDHW" },

@@ -11,7 +11,7 @@ export const contentType = "image/png";
 
 export default async function AppleIcon() {
   const buf = await readFile(
-    path.join(process.cwd(), "public", "avatar-ink.png"),
+    path.join(process.cwd(), "public", "avatar.png"),
   );
   const dataUri = `data:image/png;base64,${buf.toString("base64")}`;
 
