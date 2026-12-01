@@ -1,19 +1,9 @@
-import localFont from "next/font/local";
+import { JetBrains_Mono } from "next/font/google";
 
-// One self-hosted variable family for the site's sans and mono tokens.
-export const obelMono = localFont({
-  variable: "--font-obel-mono",
+// Keep one site-wide font token so sans and mono utilities use the same family.
+export const jetBrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   display: "swap",
-  src: [
-    {
-      path: "./ObelMono-Variable.ttf",
-      weight: "100 900",
-      style: "normal",
-    },
-    {
-      path: "./ObelMono-VariableItalic.ttf",
-      weight: "100 900",
-      style: "italic",
-    },
-  ],
+  weight: "400",
+  subsets: ["latin"],
 });
